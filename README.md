@@ -73,7 +73,7 @@ English version is on [labuladong.online](https://labuladong.online/algo/en/) to
 
 * [本站简介](https://labuladong.online/algo/home/)
 
-* [针对初学和速成的学习规划](https://labuladong.online/algo/menu/plan/)
+* [针对初学和速成的学习规划](https://labuladong.github.io/algo/menu/plan/)
   * [速成目录学习规划](https://labuladong.online/algo/intro/quick-learning-plan/)
   * [完整目录学习规划](https://labuladong.online/algo/intro/beginner-learning-plan/)
   * [算法刷题的重点和坑](https://labuladong.online/algo/intro/how-to-learn-algorithms/)
